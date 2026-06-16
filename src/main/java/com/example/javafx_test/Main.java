@@ -111,7 +111,7 @@ public class Main extends Application {
     //logout
     public void logout(Stage stage)
     {
-        // logout allert
+        // Logout allert
         Alert alert = new Alert(Alert.AlertType.CONFIRMATION);
         alert.setTitle("Logout");
         alert.setHeaderText("You are about to logout!");
